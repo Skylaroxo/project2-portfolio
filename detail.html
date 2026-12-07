@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shanghai Football Only | Skylar Zhang</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Sanchez&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script type="module" src="js/bootstrap.bundle.min.js"></script>
@@ -13,24 +17,129 @@
 <body>
 
   <!-- NAVBAR (same as index.html) -->
-  <header>
+  <header class="site-header">
+    <nav class="navbar md:navbar-expand">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.png" alt="Skylar Zhang logo" class="site-logo">
+        </a>
 
+        <dialog class="drawer drawer-end" tabindex="-1" id="navbarNav" aria-labelledby="navbarNavLabel">
+          <div class="drawer-header">
+            <h2 class="drawer-title" id="navbarNavLabel">Menu</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="detail.html">Case Study</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+
+        <div class="nav-tools">
+          <span class="badge theme-primary" aria-live="polite">Saved: <span id="savedCount">0</span></span>
+          <button type="button" id="themeBtn" class="btn-subtle theme-secondary" aria-pressed="false">Dark mode</button>
+          <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main class="container py-5">
+    <p class="card-meta">Case Study · Event Curation · 2024</p>
+    <h1 class="detail-title">Shanghai Football Only</h1>
+    <p class="detail-lead">A one-day football-themed fan art expo that a friend and I co-curated and co-funded. It brought 400 attendees and 82 exhibitors together, and every ticket sold out within 10 days.</p>
 
-    <!-- h1 title + lead text -->
-
-
-    <div class="row g-4">
+    <div class="row g-4 mt-4">
 
       <!-- MAIN CONTENT (md:col-8): overview, media, accordion FAQ, results / key points -->
       <div class="col-12 md:col-8">
+        <img src="images/football-only.jpg" alt="Fans browsing exhibitor tables at the Shanghai Football Only expo" class="detail-img">
+
+        <h2 class="mt-5">The Challenge</h2>
+        <p>Football fans who make fan art, zines and handmade goods had few events made just for them. My friend and I wanted to create a space where they could sell their work and meet each other in person. We planned the whole event ourselves and paid for it with our own money, so every decision about tickets, booths and costs mattered.</p>
+
+        <h2 class="mt-5">The Solution</h2>
+        <p>We planned a one-day "ONLY" expo focused on football fan creations. Together we recruited exhibitors, opened ticket sales, and promoted the event on Weibo and Xiaohongshu.</p>
+        <p id="moreText" class="d-none">As the visual designer, I created the event's poster, signing board, zine cover, custom water bottle labels, badges and venue map. I also handled the venue logistics and led a team of 19 staff members on the day.</p>
+        <button type="button" id="readMoreBtn" class="btn-outline theme-primary" aria-controls="moreText" aria-expanded="false">Read more</button>
+
+        <h2 class="mt-5">Results &amp; Key Outcomes</h2>
+
+        <div class="results-grid">
+          <div class="result">
+            <p class="result-number">400</p>
+            <p>tickets sold out in 10 days</p>
+          </div>
+          <div class="result">
+            <p class="result-number">82</p>
+            <p>exhibitors</p>
+          </div>
+          <div class="result">
+            <p class="result-number">500+</p>
+            <p>participants on the day</p>
+          </div>
+        </div>
+        <p>The expo received positive engagement on Weibo and Xiaohongshu after the event, and earned a strong return through ticket sales, merchandise sales and booth revenue.</p>
+
+        <h2 class="mt-5">FAQ</h2>
+        <div class="accordion">
+          <details class="accordion-item" name="faq">
+            <summary class="accordion-header">
+              What is an "ONLY" expo?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">
+              <p>An ONLY is a fan event focused on one single theme. Shanghai Football Only was made just for football fan creators and their fan art, zines and handmade goods.</p>
+            </div>
+          </details>
+          <details class="accordion-item" name="faq">
+            <summary class="accordion-header">
+              How was the event funded?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">
+              <p>My friend and I paid for it with our own money, then earned a return through ticket sales, merchandise sales and booth revenue.</p>
+            </div>
+          </details>
+          <details class="accordion-item" name="faq">
+            <summary class="accordion-header">
+              How did you promote it?
+              <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">
+              <p>We promoted the expo on Weibo and Xiaohongshu, and all 400 tickets sold out within 10 days.</p>
+            </div>
+          </details>
+        </div>
+
+        <a href="index.html" class="btn-solid theme-primary mt-5">Back to all projects</a>
 
       </div>
 
-      <!-- SIDEBAR (md:col-4): metadata list + custom CSS Grid block -->
+      <!-- SIDEBAR (md:col-4): project info list -->
       <aside class="col-12 md:col-4">
+        <div class="meta-box">
+          <h2 class="meta-heading">Project Info</h2>
+          <dl class="meta-list">
+            <dt>Date</dt>
+            <dd>April – August 2024</dd>
+            <dt>Category</dt>
+            <dd>Event Curation · Visual Design</dd>
+            <dt>My Role</dt>
+            <dd>Co-curator &amp; Co-investor</dd>
+            <dt>Tools Used</dt>
+            <dd>Adobe Illustrator, Procreate, CPP (ComiCup Infinite Doujin Station), Weibo &amp; Xiaohongshu</dd>
+            <dt>Team</dt>
+            <dd>2 co-curators (a friend and me), 19 staff members</dd>
+            <dt>Location</dt>
+            <dd>Shanghai, China</dd>
+          </dl>
+        </div>
 
       </aside>
 
@@ -39,7 +148,15 @@
   </main>
 
   <!-- FOOTER (same as index.html) -->
-  <footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Skylar Zhang</p>
+      <ul class="footer-links">
+        <li><a href="https://www.instagram.com/skylarzzz_oxo/">Instagram</a></li>
+        <li><a href="https://github.com/Skylaroxo">GitHub</a></li>
+        <li><a href="mailto:skylarrr.zhang@mail.utoronto.ca">Email</a></li>
+      </ul>
+    </div>
 
   </footer>
 
