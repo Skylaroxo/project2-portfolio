@@ -44,6 +44,7 @@ h1, h2, h3, .navbar-brand {
 /* NAVBAR */
 .site-header {
       background-color: var(--bs-primary-bg-subtle);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .site-logo {
