@@ -1,13 +1,15 @@
 // Portfolio projects shown as cards on index.html.
 // Each object has: id, title, category, description, image, alt,
 // plus my own fields: year and role.
+// link: where the Details button goes (detail page, a PDF, or the film).
+// details: longer text shown in a dialog when there is no link (self-portraits).
 const projects = [
   {
     id: 1,
     title: "Shanghai Football Only",
     category: "Event",
     year: 2024,
-    role: "Co-curator & Co-investor",
+    role: "Co-curator, Co-investor & Visual Designer",
     description: "A one-day football fan art expo I co-curated and co-funded. 400 tickets sold out in 10 days.",
     image: "images/football-only.jpg",
     alt: "Shanghai Football Only fan art expo"
