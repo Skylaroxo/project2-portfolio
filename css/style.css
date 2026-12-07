@@ -3,7 +3,121 @@
 /* 1. DESIGN TOKENS: CSS variables that match the Figma style guide
       (colors, spacing, radius) + override the Bootstrap primary theme */
 :root {
+      --color-navy: #2F4660;
+      --color-sky: #C9E0FF;
+      --color-white: #FFFFFF;
+      --color-ink: #1A1A1A;
+      --color-grey: #666666;
 
+      --font-heading: "Sanchez", Georgia, serif;
+      --font-body: "Montserrat", Arial, sans-serif;
+
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 2rem;
+      --radius: 12px;
+
+      --bs-primary-base: var(--color-navy);
+      --bs-primary-bg: var(--color-navy);
+      --bs-primary-fg: var(--color-navy);
+      --bs-primary-fg-emphasis: var(--color-navy);
+      --bs-primary-bg-subtle: var(--color-sky);
+      --bs-primary-border: var(--color-navy);
+      --bs-primary-contrast: var(--color-white);
+}
+
+[data-bs-theme="dark"] {
+      --bs-primary-fg: var(--color-sky);
+      --bs-primary-fg-emphasis: var(--color-sky);
+      --bs-primary-bg-subtle: #1E2D3E;
+      --bs-primary-border: var(--color-sky);
+}
+
+body {
+      font-family: var(--font-body);
+}
+
+h1, h2, h3, .navbar-brand {
+      font-family: var(--font-heading);
+}
+
+/* NAVBAR */
+.site-header {
+      background-color: var(--bs-primary-bg-subtle);
+}
+
+.site-logo {
+      height: 48px;
+      width: auto;
+}
+
+.site-header .container {
+      flex-wrap: nowrap;
+}
+
+.nav-tools {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-left: auto;
+}
+
+/* HERO */
+.hero-kicker {
+      color: var(--bs-primary-fg);
+      font-weight: 600;
+      margin-bottom: var(--space-sm);
+}
+
+.hero-title {
+      font-size: 3.5rem;
+      color: var(--bs-primary-fg);
+}
+
+.hero-text {
+      max-width: 36rem;
+      margin-bottom: var(--space-lg);
+}
+
+.hero-photo {
+      width: 300px;
+      height: 300px;
+      border: 6px solid var(--color-sky);
+      display: block;
+      margin: 0 auto;
+}
+
+.section-title {
+      margin-bottom: var(--space-lg);
+}
+
+
+/* PROJECT CARDS */
+.project-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+}
+
+.project-card .card-img-top {
+      height: 240px;
+}
+
+.card-meta {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--bs-primary-fg);
+      margin-bottom: var(--space-sm);
+}
+
+.card-role {
+      font-style: italic;
+      color: var(--color-grey);
+}
+
+[data-bs-theme="dark"] .card-role {
+      color: var(--color-sky);
 }
 
 
