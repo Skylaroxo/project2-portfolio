@@ -122,6 +122,62 @@ h1, h2, h3, .navbar-brand {
 
 
 /* 2. CUSTOM CSS GRID LAYOUT (e.g. results stats block on detail.html) */
+.results-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+}
+
+.result {
+      background-color: var(--bs-primary-bg-subtle);
+      border-radius: var(--radius);
+      padding: var(--space-md);
+      text-align: center;
+}
+
+.result-number {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      color: var(--bs-primary-fg);
+      margin-bottom: 0;
+}
+
+
+/* DETAIL PAGE */
+      .detail-title {
+      font-size: 3rem;
+      color: var(--bs-primary-fg);
+}
+
+.detail-lead {
+      font-size: 1.15rem;
+      max-width: 48rem;
+}
+
+.detail-img {
+      width: 100%;
+      border-radius: var(--radius);
+}
+
+.meta-box {
+      border: 2px solid var(--color-sky);
+      border-radius: var(--radius);
+      padding: var(--space-lg);
+}
+
+.meta-heading {
+      font-size: 1.5rem;
+}
+
+.meta-list dt {
+      color: var(--bs-primary-fg);
+      margin-top: var(--space-md);
+}
+
+.meta-list dd {
+      margin-left: 0;
+}
 
 
 /* 3. CUSTOM FLEXBOX LAYOUT (e.g. footer or card meta row) */
@@ -135,6 +191,7 @@ h1, h2, h3, .navbar-brand {
       background-color: var(--color-navy);
       color: var(--color-white);
       padding: var(--space-lg) 0;
+      margin-top: 4rem;
 }
 
 .footer-inner {
@@ -159,6 +216,12 @@ h1, h2, h3, .navbar-brand {
 
 .footer-links a {
   color: var(--color-sky);
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  text-decoration: underline;
 }
 
 /* 4. SAVED STATE AND OTHER STYLES */
@@ -177,4 +240,9 @@ h1, h2, h3, .navbar-brand {
       justify-content: space-between;
       align-items: center;
       gap: var(--space-md);
+}
+
+/* keep the closed project dialog from taking up space at the bottom of the page */
+#projectDialog:not([open]) {
+  display: none;
 }
