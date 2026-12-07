@@ -125,6 +125,56 @@ h1, h2, h3, .navbar-brand {
 
 
 /* 3. CUSTOM FLEXBOX LAYOUT (e.g. footer or card meta row) */
+.card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+}
 
+.site-footer {
+      background-color: var(--color-navy);
+      color: var(--color-white);
+      padding: var(--space-lg) 0;
+}
+
+.footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-links {
+      display: flex;
+      gap: var(--space-md);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+}
+
+.footer-links a {
+  color: var(--color-sky);
+}
 
 /* 4. SAVED STATE AND OTHER STYLES */
+.save-btn.is-saved {
+      background-color: var(--color-sky);
+      color: var(--color-navy);
+}
+
+.dialog-img {
+      width: 100%;
+      border-radius: var(--radius);
+}
+
+#projectDialog .dialog-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+}
