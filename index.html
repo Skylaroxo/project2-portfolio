@@ -74,15 +74,21 @@
 
   </main>
   
-  <dialog class="dialog" id="projectDialog" aria-labelledby="dialogTitle">
+  <dialog class="dialog dialog-xl" id="projectDialog" aria-labelledby="dialogTitle">
     <div class="dialog-header">
       <h2 class="dialog-title" id="dialogTitle">Project</h2>
       <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
     </div>
     <div class="dialog-body">
-      <img id="dialogImg" src="images/logo.png" alt="" class="dialog-img">
-      <p id="dialogMeta" class="card-meta"></p>
-      <p id="dialogText"></p>
+      <div class="row g-4 align-items-center">
+        <div class="col-12 md:col-7">
+          <img id="dialogImg" src="images/logo.png" alt="" class="dialog-img">
+        </div>
+        <div class="col-12 md:col-5">
+          <p id="dialogMeta" class="card-meta"></p>
+          <p id="dialogText"></p>
+        </div>
+      </div>
     </div>
   </dialog>
 
