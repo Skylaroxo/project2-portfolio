@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shanghai Football Only | Skylar Zhang</title>
-  <link rel="icon" href="images/logo.png">
+  <link rel="icon" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Sanchez&display=swap" rel="stylesheet">
@@ -58,7 +58,41 @@
 
       <!-- MAIN CONTENT (md:col-8): overview, media, accordion FAQ, results / key points -->
       <div class="col-12 md:col-8">
-        <img src="images/football-only.jpg" alt="Fans browsing exhibitor tables at the Shanghai Football Only expo" class="detail-img">
+        <!-- CAROUSEL: photos from the expo -->
+        <div id="footballCarousel" class="carousel carousel-overlay slide">
+          <div class="carousel-inner rounded-5">
+            <div class="carousel-item active">
+              <img src="images/football-expo.jpg" class="d-block w-100" alt="Crowd of fans in football jerseys at the Shanghai Football Only expo">
+            </div>
+            <div class="carousel-item">
+              <img src="images/football-shopping.jpg" class="d-block w-100" alt="Fans browsing fan art, badges and zines at exhibitor tables">
+            </div>
+            <div class="carousel-item">
+              <img src="images/football-screen.jpg" class="d-block w-100" alt="Welcome screen at the expo reading Welcome to Football Only, with illustrated football characters">
+            </div>
+            <div class="carousel-item">
+              <img src="images/football-signing-wall.jpg" class="d-block w-100" alt="Signing wall I designed, covered in handwritten messages from attendees">
+            </div>
+          </div>
+          <div class="carousel-overlay-controls">
+            <div>
+              <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#footballCarousel" data-bs-slide="prev">
+                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#footballCarousel" data-bs-slide="next">
+                <span class="carousel-icon-next" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#footballCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#footballCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#footballCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              <button type="button" data-bs-target="#footballCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+          </div>
+        </div>
 
         <h2 class="mt-5">The Challenge</h2>
         <p>Football fans who make fan art, zines and handmade goods had few events made just for them. My friend and I wanted to create a space where they could sell their work and meet each other in person. We planned the whole event ourselves and paid for it with our own money, so every decision about tickets, booths and costs mattered.</p>
