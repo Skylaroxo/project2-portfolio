@@ -100,3 +100,20 @@ if (projectList) {
 
 
 // EXTRA FEATURE 2: (e.g. Read more / Show less on the detail page)
+// - #readMoreBtn toggles d-none on #moreText, changes its text and updates aria-expanded.
+const readMoreBtn = document.querySelector("#readMoreBtn");
+const moreText = document.querySelector("#moreText");
+
+if (readMoreBtn) {
+  readMoreBtn.addEventListener("click", () => {
+    const isHidden = moreText.classList.toggle("d-none");
+
+    if (isHidden == true) {
+      readMoreBtn.textContent = "Read more";
+      readMoreBtn.setAttribute("aria-expanded", "false");
+    } else {
+      readMoreBtn.textContent = "Show less";
+      readMoreBtn.setAttribute("aria-expanded", "true");
+    }
+  });
+}
