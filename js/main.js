@@ -17,13 +17,17 @@ themeBtn.addEventListener("click", () => {
 
 // DYNAMIC CONTENT (index.html only)
 // - detailsButton(project): a link if the project has one, otherwise a button that opens the dialog.
+//   PDFs and outside sites open in a new tab; the case study page opens in the same tab.
 function detailsButton(project) {
-  if (project.link !== "") {
+  if (project.link === "detail.html") {
     return `<a href="${project.link}" class="btn-outline theme-primary">Details</a>`;
+  } else if (project.link !== "") {
+    return `<a href="${project.link}" class="btn-outline theme-primary" target="_blank" rel="noopener">Details</a>`;
   }
   return `<button type="button" class="btn-outline theme-primary details-btn" data-id="${project.id}"
             data-bs-toggle="dialog" data-bs-target="#projectDialog">Details</button>`;
 }
+
 // - cardHTML(project): returns the HTML for one card
 //   (image with alt, title, category, short text, Details link, Save button).
 function cardHTML(project) {
