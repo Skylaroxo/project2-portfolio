@@ -1,6 +1,6 @@
 // Project 2: Skylar Zhang Portfolio. Shared by index.html, detail.html and contact.html.
-// AI use: I used Claude to plan the site, explain Bootstrap 6 and JavaScript steps, and check my code. I understand and can explain every line.
-
+// AI use: Claude generated the empty starter framework and helped me plan, compare, check and debug my code.
+// Where I adopted Claude's suggestions, I tested and changed them. I understand and can explain every line.
 
 // REQUIRED 1: DARK MODE TOGGLE
 // - #themeBtn switches data-bs-theme on <html> between "light" and "dark".
@@ -57,7 +57,7 @@ if (projectList) {
 
 
 // REQUIRED 2: SAVED ITEMS COUNTER
-// - One listener on #projectList for the Save buttons.
+// - One listener on #projectList for the Save and Details buttons.
 // - Save: toggle the saved state (text and style) and aria-pressed, then update the navbar count.
 // - Details (self-portraits): fill the dialog with that project's text.
 //   Bootstrap opens the dialog because the button has data-bs-toggle="dialog".
@@ -100,7 +100,7 @@ if (projectList) {
   });
 }
 
-// EXTRA FEATURE 1: (e.g. live character counter on the contact message)
+// EXTRA FEATURE 1: LIVE CHARACTER COUNTER (contact.html only)
 // - Every time the visitor types in #message, show how many characters they used out of 500.
 const message = document.querySelector("#message");
 const charCount = document.querySelector("#charCount");
@@ -111,7 +111,7 @@ if (message) {
   });
 }
 
-// EXTRA FEATURE 2: (e.g. Read more / Show less on the detail page)
+// EXTRA FEATURE 2: READ MORE / SHOW LESS (detail.html only)
 // - #readMoreBtn toggles d-none on #moreText, changes its text and updates aria-expanded.
 const readMoreBtn = document.querySelector("#readMoreBtn");
 const moreText = document.querySelector("#moreText");
