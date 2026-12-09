@@ -101,7 +101,15 @@ if (projectList) {
 }
 
 // EXTRA FEATURE 1: (e.g. live character counter on the contact message)
+// - Every time the visitor types in #message, show how many characters they used out of 500.
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
 
+if (message) {
+  message.addEventListener("input", () => {
+    charCount.textContent = `${message.value.length} / 500 characters`;
+  });
+}
 
 // EXTRA FEATURE 2: (e.g. Read more / Show less on the detail page)
 // - #readMoreBtn toggles d-none on #moreText, changes its text and updates aria-expanded.

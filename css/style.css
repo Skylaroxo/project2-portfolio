@@ -65,18 +65,14 @@ h1, h2, h3, .navbar-brand {
 
 /* space between the sticky header and the page content */
 main {
-  margin-top: var(--space-lg);
+      margin-top: var(--space-lg);
 }
 
 /* HERO */
-.hero-kicker {
-      color: var(--bs-primary-fg);
-      font-weight: 600;
-      margin-bottom: var(--space-sm);
-}
-
 .hero-title {
-      font-size: 3.5rem;
+      font-family: "Press Start 2P", monospace;
+      font-size: 2rem;
+      line-height: 1.4;
       color: var(--bs-primary-fg);
 }
 
@@ -151,8 +147,10 @@ main {
 
 
 /* DETAIL PAGE */
-      .detail-title {
-      font-size: 3rem;
+.detail-title {
+      font-family: "Press Start 2P", monospace;
+      font-size: 1.6rem;
+      line-height: 1.5;
       color: var(--bs-primary-fg);
 }
 
@@ -209,7 +207,7 @@ main {
 }
 
 .footer-inner p {
-  margin: 0;
+      margin: 0;
 }
 
 .footer-links {
@@ -221,13 +219,18 @@ main {
 }
 
 .footer-links a {
-  color: var(--color-sky);
-  text-decoration: none;
+      color: var(--color-sky);
+      text-decoration: none;
 }
 
 .footer-links a:hover,
 .footer-links a:focus {
-  text-decoration: underline;
+      text-decoration: underline;
+}
+
+/* CONTACT PAGE */
+.contact-form {
+      max-width: 900px;
 }
 
 /* 4. SAVED STATE AND OTHER STYLES */
