@@ -38,7 +38,7 @@ const projects = [
   {
     id: 4,
     title: "Pink Prejudice",
-    category: "Art",
+    category: "Portrait",
     year: 2025,
     role: "Artist (Vector Self-Portrait)",
     description: "A vector self-portrait about my pink hair and the emojis of judgment it attracts from others.",
@@ -50,7 +50,7 @@ const projects = [
   {
     id: 5,
     title: "Welcome to the Emo Parade",
-    category: "Art",
+    category: "Portrait",
     year: 2025,
     role: "Artist (Raster Self-Portrait)",
     description: "A raster self-portrait of me styled as an emo kid for an MCR concert, exploring identity as performance.",
@@ -62,7 +62,7 @@ const projects = [
   {
     id: 6,
     title: "Blue Is the Color",
-    category: "Art",
+    category: "Portrait",
     year: 2025,
     role: "Artist (Photograph Self-Portrait)",
     description: "A poster-style photo collage of me in a Chelsea jersey, about personal and collective fan identity.",
@@ -74,7 +74,7 @@ const projects = [
   {
     id: 7,
     title: "The Face Being Interpreted",
-    category: "Art",
+    category: "Portrait",
     year: 2025,
     role: "Artist (Collage Self-Portrait)",
     description: "A collage self-portrait using Chinese physiognomy labels to question how society judges people by appearance.",
